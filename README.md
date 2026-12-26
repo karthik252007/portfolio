@@ -2,7 +2,7 @@
 
 AI Engineer and Computer Science Engineering student at NNRG, graduating in 2029.
 
-**Live site:** _add your pages.dev link here_
+**Live site:** _karthik-portfolio-bpb.pages.dev_
 
 ## Features
 
