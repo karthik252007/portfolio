@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Devaraju Karthik Raju | AI Engineer</title>
+<meta name="claude:search" content="Personal portfolio of Devaraju Karthik Raju, AI engineer and computer science student. A dark single-page site with a spinning fire-wheel effect, projects, skills and contact details.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Manrope:wght@400;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&display=swap');
+:root{--bg:#07060D;--s:#110F1C;--t:#F4F2FF;--m:#A7A3BD;--v:#8B5CF6;--c:#22D3EE;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(80px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--t);font:17px/1.7 Manrope,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1}
+h1,h2{font-size:clamp(3rem,9vw,8.5rem);letter-spacing:-.03em}
+h2{font-size:clamp(2.6rem,6vw,5rem);margin-bottom:3rem}
+h3{font-size:2rem;margin-bottom:.8rem}
+a{color:var(--c)}p{max-width:62ch}
+:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;align-items:center;padding:.8rem 5vw;background:#07060d99;backdrop-filter:blur(14px);font-size:14px}
+nav a{color:var(--t);text-decoration:none}nav a:hover{color:var(--c)}
+nav b{margin-right:auto;font:700 1.5rem 'Bricolage Grotesque',sans-serif}
+.mono,small{font:13px/1.8 'JetBrains Mono',monospace;color:var(--m)}
+section{padding:7rem 6vw;position:relative}
+.hero{text-align:center;padding-top:3rem;background:radial-gradient(circle at 50% 42%,#8b5cf633,transparent 45%)}
+.stage{position:relative;height:min(520px,90vw);margin:1rem 0}
+canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.photo{position:absolute;left:50%;top:50%;translate:-50% -50%;width:min(270px,55vw);aspect-ratio:1;border-radius:50%;border:2px solid var(--v);background:var(--s);box-shadow:0 0 70px #8b5cf655;display:grid;place-items:center;overflow:hidden;z-index:1;font:700 4rem 'Bricolage Grotesque',sans-serif}
+.photo img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.hero p{margin:1rem auto}
+.btn{display:inline-block;border:1px solid var(--v);border-radius:99px;padding:.7rem 1.6rem;margin:.4rem;color:var(--t);background:none;font:700 15px Manrope,sans-serif;text-decoration:none;cursor:pointer}
+.fill{background:var(--v);color:var(--bg)}
+.work{display:grid;grid-template-columns:7fr 5fr;gap:3rem;align-items:center;margin-bottom:6rem}
+.work:nth-of-type(even){grid-template-columns:5fr 7fr}.work:nth-of-type(even) .art{order:2}
+.art{aspect-ratio:4/3;background:var(--s);border-radius:20px;position:relative;overflow:hidden;transition:transform .5s ease-out,filter .5s}
+.art:hover{transform:perspective(900px) rotateY(4deg);filter:brightness(1.25)}
+.art svg{width:100%;height:100%}
+.art span{position:absolute;left:12px;bottom:12px;padding:4px 10px;border-radius:8px;background:#07060db0;backdrop-filter:blur(8px)}
+.todo{border-left:3px solid var(--v);padding-left:.8rem;color:var(--m);margin:1rem 0}
+.split{display:grid;grid-template-columns:5fr 7fr;gap:3rem}
+details{border-bottom:1px solid #a7a3bd44;padding:1.2rem 0}
+summary{cursor:pointer;font:700 1.5rem 'Bricolage Grotesque',sans-serif}
+.res p{font:700 clamp(1.8rem,4vw,3.5rem)/1.4 'Bricolage Grotesque',sans-serif;max-width:none}
+input,textarea{width:100%;background:var(--s);border:1px solid #a7a3bd55;border-radius:10px;color:var(--t);font:inherit;padding:.7rem;margin-bottom:1rem}
+footer{padding:2rem 6vw}
+.rv{opacity:0;translate:0 24px;transition:.6s ease-out}.in{opacity:1;translate:none}
+@media(max-width:760px){.work,.work:nth-of-type(even),.split{grid-template-columns:1fr}.work:nth-of-type(even) .art{order:0}section{padding:4.5rem 6vw}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;translate:none}}
+h1,h2,h3,summary,nav,.btn,.res p,nav b,.photo,.mono,small{font-family:'Pixelify Sans',monospace!important}
+h1,h2{letter-spacing:0;line-height:1.05}
+.art,.photo,.btn,input,textarea{border-radius:0!important}
+.art,.work>div:not(.art),details,#about .rv,.say{border:4px double var(--t);background:#07060d;padding:1.2rem}
+.art{padding:0}details{margin-bottom:1rem}
+.photo{border:4px solid var(--t);box-shadow:8px 8px 0 var(--v)}
+.btn{border:3px solid var(--t);text-transform:uppercase}
+.btn:hover,.btn:focus-visible{border-color:var(--c);box-shadow:5px 5px 0 var(--v)}
+nav{border-bottom:4px double var(--t)}
+nav a::before{content:'◆ ';color:var(--c);visibility:hidden}
+nav a:hover::before,nav a:focus-visible::before{visibility:visible}
+.say{max-width:720px;margin:1rem auto;text-align:left;min-height:6rem}
+.stage canvas{inset:-12% -6vw;width:calc(100% + 12vw);height:124%}
+.photo{border-radius:50%!important;border:4px solid #ffd27a;box-shadow:0 0 0 6px #07060d,0 0 30px 10px #ffb347,0 0 90px 30px #ff7a1a88}
+.hero h1,.hero>p,.say,.hero .btn{position:relative;z-index:2}
+:root[data-theme="light"]{--bg:#F7F5FF;--s:#FFFFFF;--t:#17122B;--m:#4B4763;--v:#6D28D9;--c:#0E7490;color-scheme:light}
+[data-theme="light"] nav{background:#f7f5ffcc}
+[data-theme="light"] .work>div:not(.art),[data-theme="light"] details,[data-theme="light"] #about .rv,[data-theme="light"] .say{background:#fff}
+[data-theme="light"] .art{background:#110F1C}
+[data-theme="light"] .art span{color:#F4F2FF}
+[data-theme="light"] .photo{box-shadow:0 0 0 6px var(--bg),0 0 30px 10px #ffb347,0 0 90px 30px #ff7a1a55}
+[data-theme="light"] canvas{filter:brightness(.7) saturate(2)}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><b>KR</b><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#research">Research</a><a href="#contact">Contact</a><span class="mono">Resume: coming soon</span><button class="btn" id="snd" aria-pressed="false" style="margin:0;padding:.2rem .8rem">Sound: off</button><button class="btn" id="theme" style="margin:0;padding:.2rem .8rem">☀️ Light</button></nav>
+<main>
+<section class="hero" id="home">
+<h1>DEVARAJU<br>KARTHIK RAJU</h1>
+<p class="mono">AI Engineer | CSE Student</p>
+<div class="stage">
+<canvas id="prism" aria-hidden="true"></canvas>
+<div class="photo">KR<img src="photo.jpg" alt="Devaraju Karthik Raju" onerror="this.remove()"></div>
+</div>
+<div class="say"><h3 id="line">Building Intelligent Systems. Turning Ideas Into Reality.</h3><small>Tip: use ← and → to move through the menu.</small></div>
+<p>I’m a Computer Science Engineering student passionate about Artificial Intelligence, Machine Learning and emerging technologies. I enjoy building practical AI-powered applications and exploring new engineering possibilities.</p>
+<a class="btn fill" href="#work">See my work</a><a class="btn" href="#contact">Let’s connect</a>
+<p><a href="https://github.com/karthik252007" target="_blank" rel="noopener">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/devaraju-karthik-raju-3a7351310/" target="_blank" rel="noopener">LinkedIn</a></p>
+<p class="mono">Scroll ↓</p>
+</section>
+<section id="work"><h2>Selected work</h2><div id="list"></div></section>
+<section id="about"><div class="split">
+<h2>Curiosity drives me. Engineering brings ideas to life.</h2>
+<div class="rv"><p>I’m Devaraju Karthik Raju, a Computer Science Engineering student at Nalla Narasimha Reddy Education Society’s Group of Institutions (NNRG), graduating in 2029.</p><br>
+<p>My interests include Artificial Intelligence, Machine Learning, Computer Vision, Generative AI and Quantum Computing. I enjoy experimenting with emerging technologies, solving practical problems and turning technical concepts into working applications.</p><br>
+<p class="mono">B.Tech, Computer Science Engineering, NNRG, 2029</p></div></div></section>
+<section id="skills"><h2>Tools I build and learn with</h2>
+<details open><summary>Programming</summary><p>Python, C, Java, JavaScript</p></details>
+<details><summary>AI and ML</summary><p>Machine Learning, Deep Learning, Computer Vision, Generative AI, AI Agents</p></details>
+<details><summary>Development</summary><p>React, Node.js, FastAPI, Streamlit</p></details>
+<details><summary>Tools</summary><p>Git, GitHub, VS Code, Google Colab, Qiskit</p></details></section>
+<section id="research" class="res"><h2>What I’m exploring <span aria-hidden="true">🔭</span></h2><p>⚛️ Quantum Computing<br>👁️ Computer Vision<br>📡 Edge AI<br>✨ Generative AI<br>🤖 Applied Machine Learning</p><small>Research interests and technical explorations, not publications.</small></section>
+<section id="contact" style="background:radial-gradient(circle at 80% 20%,#8b5cf633,transparent 50%)">
+<div role="img" aria-label="thumbs up" style="font-size:5rem;line-height:1;margin-bottom:1rem">👍</div>
+<h2>Have an idea? Let’s turn it into something intelligent.</h2>
+<div class="split"><div><p><a href="mailto:devarajukarthikraju@gmail.com">devarajukarthikraju@gmail.com</a></p><p><a href="https://github.com/karthik252007" target="_blank" rel="noopener">GitHub</a></p><p><a href="https://www.linkedin.com/in/devaraju-karthik-raju-3a7351310/" target="_blank" rel="noopener">LinkedIn</a></p></div>
+<div><label for="n">Your name</label><input id="n"><label for="msg">Message</label><textarea id="msg" rows="4"></textarea><button class="btn fill" id="send">Open email draft</button></div></div></section>
+</main>
+<footer class="mono">© 2026 Devaraju Karthik Raju</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const projects=[
+["Debris Detection / SONAR_X1","Computer vision","Underwater debris is hard to pick out in side-scan sonar imagery.","AI/ML development and application prototyping.","YOLO object detection, Python, Streamlit","Add verified performance and project outcome.","https://github.com/karthik252007/debris-detection",'<path d="M200 20 40 300M200 20 360 300" stroke="#22D3EE" fill="none"/><path d="M110 180q90 50 180 0M75 240q125 70 250 0" stroke="#8B5CF6" fill="none"/><rect x="220" y="190" width="45" height="30" fill="none" stroke="#F4F2FF"/>'],
+["QuantumVerse 4.0: Quantum Radar Battleship","Quantum computing","Can an object be detected without directly interacting with it? A simulation of Elitzur–Vaidman interaction-free measurement.","Quantum computing experimentation and project development.","Python, Qiskit","Add verified experimental results.","https://github.com/karthik252007/QuantumVerse4.0-quantum-radar-battleship",'<path d="M40 150H130L200 70 270 150 200 230 130 150M270 150H360" stroke="#8B5CF6" stroke-width="2" fill="none"/><circle cx="200" cy="230" r="14" fill="#22D3EE"/>'],
+["Rockfall Prediction (experimental prototype)","Predictive analytics","Estimating rockfall risk from geological and environmental parameters.","Dataset preparation, feature engineering, ML implementation and application prototyping.","Python, Pandas, Scikit-learn, Random Forest, Streamlit","Add a verified outcome.","",'<path d="M0 300V90L110 130 180 220 400 270V300Z" fill="#8b5cf644"/><path d="M150 100l25 10-10 25-24-8zM225 170l18 8-9 18-17-7z" fill="#F4F2FF"/>']];
+list.innerHTML=projects.map(p=>`<article class="work rv"><div class="art">${p[6].includes('debris')?'<img src="sonar.jpg" loading="lazy" alt="Sonar_X1 concept art: an underwater vehicle scanning the seabed and flagging a rusty barrel as debris" style="width:100%;height:100%;object-fit:cover">':`<img src="${p[1][0]==='Q'?'quantum.png':'rockfall.png'}" loading="lazy" alt="${p[0]} concept art" style="width:100%;height:100%;object-fit:contain">`}</div><div><small>${p[1]}</small><h3>${p[0]}</h3><p>${p[2]}</p><p><b>My contribution:</b> ${p[3]}</p><small>${p[4]}</small>${p[6].includes('debris')?'<a class="btn fill" href="https://debris-detection-bjedvbtunexhmgji2udfrp.streamlit.app/" target="_blank" rel="noopener">Open live demo</a>':''}${p[6]?`<a class="btn" href="${p[6]}" target="_blank" rel="noopener">View on GitHub</a>`:'<small>No public repository</small>'}</div></article>`).join('');
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.1});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+send.onclick=()=>location.href='mailto:devarajukarthikraju@gmail.com?subject='+encodeURIComponent('Portfolio enquiry from '+n.value)+'&body='+encodeURIComponent(msg.value);
+try{
+const cv=document.getElementById('prism'),ph=document.querySelector('.photo'),r=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true}),s=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,1,.1,50);
+cam.position.z=9;
+const N=innerWidth<760?900:1800,pos=new Float32Array(N*6),col=new Float32Array(N*6),g=new THREE.BufferGeometry(),wheel=new THREE.Group();
+const sp=Array.from({length:N},(_,i)=>({a:(i%6)*Math.PI/3+(Math.random()-.5)*(i%4?.8:6.3),o:Math.random(),v:.35+Math.random()*.6,d:2+Math.random()*3.5,z:(Math.random()-.5)*1.6}));
+for(let i=0;i<N;i++)col.set([1,.93,.7,.75,.28,.02],i*6);
+g.setAttribute('position',new THREE.BufferAttribute(pos,3));g.setAttribute('color',new THREE.BufferAttribute(col,3));
+const lines=new THREE.LineSegments(g,new THREE.LineBasicMaterial({vertexColors:true,blending:THREE.AdditiveBlending,transparent:true,depthWrite:false}));
+lines.frustumCulled=false;wheel.add(lines);s.add(wheel);
+let mx=0,my=0;const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+const draw=(ms=0)=>{const w=cv.clientWidth,h=cv.clientHeight,t=ms/1000;r.setPixelRatio(Math.min(devicePixelRatio,1.5));r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();
+const r0=ph.offsetWidth/2/h*6.55;
+sp.forEach((q,i)=>{const p=(q.o+t*q.v)%1;[p,Math.max(0,p-.07)].forEach((k,j)=>{const a=q.a+t*2.2-k*1.7,d=r0+k*q.d;pos.set([Math.cos(a)*d,Math.sin(a)*d-k*k*.6,q.z*k],i*6+j*3)})});
+g.attributes.position.needsUpdate=true;wheel.rotation.set(my*.5,mx*.6,0);r.render(s,cam)};
+draw();if(!still)(function loop(ms){if(scrollY<innerHeight*1.5)draw(ms);requestAnimationFrame(loop)})(0);
+}catch(e){document.getElementById('prism').style.background='conic-gradient(from 150deg at 50% 5%,#8b5cf655 60deg,transparent 0)'}
+</script>
+<script>
+(()=>{const el=document.getElementById('line'),text=el.textContent;
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){el.setAttribute('aria-label',text);let i=0;el.textContent='';const t=setInterval(()=>{el.textContent=text.slice(0,++i);if(i>=text.length)clearInterval(t)},45)}
+const links=[...document.querySelectorAll('nav a')];
+addEventListener('keydown',e=>{if(e.target.matches('input,textarea')||e.altKey||e.metaKey||e.ctrlKey)return;const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d)return;e.preventDefault();const i=links.indexOf(document.activeElement);links[i<0?0:(i+d+links.length)%links.length].focus()})})();
+</script>
+<script>
+(()=>{let ac,on=false;const b=document.getElementById('snd');
+const beep=(f,d=.05,at=0)=>{if(!on||!ac)return;const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+at;o.type='square';o.frequency.value=f;g.gain.setValueAtTime(.04,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d)};
+const say=()=>{for(let i=0;i<18;i++)beep(i%3?330:392,.03,i*.06)};
+b.onclick=()=>{on=!on;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}b.textContent='Sound: '+(on?'on':'off');b.setAttribute('aria-pressed',on);say()};
+const q='a,button,summary';
+document.addEventListener('pointerover',e=>{const t=e.target.closest(q);if(t&&!t.contains(e.relatedTarget))beep(660)});
+document.addEventListener('focusin',e=>{if(e.target.matches(q))beep(660)});
+document.addEventListener('click',e=>{const t=e.target.closest(q);if(t&&t!==b){beep(523,.07);beep(1046,.12,.07)}})})();
+</script>
+<script>
+(()=>{const b=document.getElementById('theme'),root=document.documentElement;
+const set=m=>{root.dataset.theme=m;b.textContent=m==='light'?'🌙 Dark':'☀️ Light';b.setAttribute('aria-label','Switch to '+(m==='light'?'dark':'light')+' mode')};
+let m='dark';try{m=localStorage.getItem('theme')||'dark'}catch(e){}set(m);
+b.onclick=()=>{const n=root.dataset.theme==='light'?'dark':'light';set(n);try{localStorage.setItem('theme',n)}catch(e){}}})();
+</script>
+</body>
+</html>
