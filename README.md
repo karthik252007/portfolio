@@ -1,6 +1,6 @@
 # Devaraju Karthik Raju | Portfolio
 
-AI Engineer and Computer Science Engineering student at NNRG, graduating in 2029.
+AI Engineer and Computer Science Engineering (Data Science) student at NNRG, graduating in 2029.
 
 **Live site:** [karthik-portfolio-bpb.pages.dev](https://karthik-portfolio-bpb.pages.dev/)
 
